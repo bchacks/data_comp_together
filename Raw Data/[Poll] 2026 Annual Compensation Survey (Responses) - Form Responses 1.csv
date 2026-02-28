@@ -1,0 +1,442 @@
+Timestamp,What business unit are you in?,"Were is your work location? 
+(e.g. Houston, Largo, Remote, etc.)","What is your pay grade? 
+(P2, M4, T5, etc.)","What is your business function? 
+(Engineering, Ops/Supply Chain, HR, etc.)","How many years of professional working experience do you have? 
+(in whole years - round appropriately - <1 put 0)","How long have you been with the company? 
+(in whole years - round appropriately - <1 put 0)","How long have you been in your current pay grade? 
+(in whole years, round appropriately - <1 put 0)",Were you eligible for a merit increase this year?,"What was your merit increase percentage for 2026?
+ (Answer as a percentage)",What degrees do you hold?,"What is your new salary after merit increase? 
+(in dollars)","What was your annual bonus payout amount in dollars?
+(if not eligible put 0)",How happy are you overall with your raise and bonus this year?,"Comments 
+(say anything you'd like)",Were you eligible for a bonus this year?
+2/22/2026 22:33:56,Raytheon,"Honolulu, HI",P3,Mission Intelligence ,12,1,1,Yes,3,"Bachelors, Masters",133900,5200,3 - Ambivalent,,Yes
+2/23/2026 4:49:14,Raytheon,UK,M4,EHS,23,12,4,Yes,3.5,Bachelors,97000,14200,4 - Happy,,Yes
+2/23/2026 5:37:03,Pratt and Whitney,Hybrid,P2,Ops,,4,1,Yes,3,Masters,97000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/23/2026 6:54:23,Collins Aerospace,Puerto Rico,P3,Software,3,0,0,Yes,1,"Bachelors, Masters",80800,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/23/2026 7:02:41,Other (e.g.) corporate,Remote,P1,Supply Chain,4,0,0,Yes,3,Masters,85490,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/23/2026 7:40:16,Raytheon,Pennsylvania,P1,Engineering,1,1,1,Yes,6,Bachelors,88117.8,6570.59,5 - Estatic,,Yes
+2/23/2026 7:47:24,Pratt and Whitney,WPB,P4,Engineering,8,8,0,Yes,3.2,Bachelors,135000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/23/2026 7:52:54,Raytheon,McKinney,P1,OSC,2,2,2,Yes,5.5,Bachelors,71957.33,5183.65,5 - Estatic,This is besides the promotion I will be receiving this year,Yes
+2/23/2026 8:00:36,Raytheon,McKinney,P2,Engineering,5,3,3,Yes,5,Bachelors,119,7500,5 - Estatic,,Yes
+2/23/2026 8:30:29,Other (e.g.) corporate,Remote,P3,Enterprise Services,5,3,2,Yes,3.04,"Bachelors, Masters",119000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/23/2026 8:39:57,Raytheon,Tewksbury,P3,Supply chain,20,14,2,Yes,3,Bachelors,95481,5565,2 - Unhappy,One of the top people on my team and part of a  succession plan but only 11% into my pay band. ,Yes
+2/23/2026 8:44:44,Raytheon,Remote,P3,Finance,8,4,0,Yes,2.8,"Bachelors, Masters",102900,0,2 - Unhappy,,No - my position is not eligible for a bonus
+2/23/2026 8:47:41,Raytheon,Remote,P4,Quality,14,4,0,Yes,3,Bachelors,144960,9530,4 - Happy,,Yes
+2/23/2026 9:37:17,Collins Aerospace,Remote,P3,Engineering,9,7,4,Yes,3,Masters,133649,5190,3 - Ambivalent,,Yes
+2/23/2026 9:57:14,Raytheon,Hybrid ,P4,Engineering,14,9,4,Yes,5,Bachelors,163600,7564,4 - Happy,,Yes
+2/23/2026 10:03:43,Pratt and Whitney,Remote,P2,Customer Support Engineering,2,2,2,Yes,3.4,"Bachelors, Masters",89762,0,4 - Happy,,No - my position is not eligible for a bonus
+2/23/2026 10:05:36,Raytheon,Andover ,P3,Engineering ,10,3,1,Yes,,None,,,,,
+2/23/2026 10:07:32,Raytheon,Tucson,P4,Contracts,9,9,3,Yes,3,"Bachelors, Masters",121076,9380,3 - Ambivalent,Manager said that merit was flat across the board at 3%. No one in our group got more or less. ,Yes
+2/23/2026 10:08:39,Raytheon,Tewksbury ,M5,Financr,12,12,0,Yes,3.25,Bachelors,156200,13000,4 - Happy,,Yes
+2/23/2026 10:31:24,Other (e.g.) corporate,,,,,,,,,,,,,,
+2/23/2026 10:37:13,Raytheon,El Segundo ,P2,Engineering ,4,4,2,Yes,5,Bachelors,106760,6676,4 - Happy,,Yes
+2/23/2026 10:39:41,Collins Aerospace,Remote,P3,Engineering,6,4,0,Yes,3,"Bachelors, Masters",100258,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/23/2026 11:39:23,Collins Aerospace,Cedar Rapids,P4,Engineering,16,16,3,Yes,4.2,Bachelors,146000,0,4 - Happy,,No - my position is not eligible for a bonus
+2/23/2026 12:01:02,Pratt and Whitney,Remote,M5,ME,15,15,2,Yes,4,Bachelors,170000,24000,4 - Happy,,Yes
+2/23/2026 12:04:59,Collins Aerospace,Cedar Rapids,P4,Engineering,10,10,1,"No - received a promotion ""inclusive og merit""",0,"Bachelors, Masters",144000,0,4 - Happy,,No - my position is not eligible for a bonus
+2/23/2026 12:06:35,Collins Aerospace,Cedar Rapids,P3,Engineering ,8,8,1,Yes,3.05,"Bachelors, Masters",117500,0,5 - Estatic,,No - my position is not eligible for a bonus
+2/23/2026 12:09:35,Raytheon,North Carolina ,P3,Finance ,16,3,1,Yes,3,"Bachelors, Masters",97644,4600,1 - Terrible,,Yes
+2/23/2026 12:21:00,Other (e.g.) corporate,Remote (AZ),P4,Finance,10,10,1,Yes,2.82,Bachelors,131000,9600,3 - Ambivalent,,Yes
+2/23/2026 12:33:41,Raytheon,Tewksbury,P4,Engineering,10,4,1,Yes,3.2,Bachelors,180000,12000,4 - Happy,,Yes
+2/23/2026 12:38:58,Raytheon,Remote,M3,Finance,10,3,0,Yes,3.5,Bachelors,111000,6500,4 - Happy,,Yes
+2/23/2026 12:48:58,Raytheon,Remote,P3,Engineering ,6,6,2,Yes,3,Bachelors,129400,7900,3 - Ambivalent,,Yes
+2/23/2026 12:56:48,Pratt and Whitney,NY,M3,Operations ,4,2,0,Yes,3,Bachelors,103000,11000,4 - Happy,,Yes
+2/23/2026 12:57:37,Collins Aerospace,Winston-Salem ,P5,Engineering,13,13,2,Yes,3,"Bachelors, Masters",154360,32146,4 - Happy,,Yes
+2/23/2026 13:01:03,Pratt and Whitney,East Hartford,P4,Engineering,8,5,0,Yes,2.52,"Bachelors, Masters",154500,0,3 - Ambivalent,"Got promoted mid way through the year, was told merit percentage was given mostly on prior promotion salary.",No - my position is not eligible for a bonus
+2/23/2026 13:39:00,Collins Aerospace,Largo,P3,Ops,7,7,1,Yes,4.2,"Bachelors, Masters",118000,7000,3 - Ambivalent,,Yes
+2/23/2026 13:39:14,Raytheon,Remote,P2,Finance,3,3,1,Yes,3.5,Bachelors,79953.75,4696.8,4 - Happy,,Yes
+2/23/2026 13:54:22,Raytheon,Tucson,P2,Engineering,4,4,4,Yes,4.1,Masters,102000,7650,4 - Happy,,Yes
+2/23/2026 14:08:07,Other (e.g.) corporate,Tucson ,P2,Engineering,0,0,0,No - too recent of a hire,0,Masters,100000,0,3 - Ambivalent,"New hire, LDP/rotational.",No - too recent of a hire
+2/23/2026 14:20:56,Pratt and Whitney,East Hartford,P4,Engineering,10,10,3,Yes,3,"Bachelors, Masters",139000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/23/2026 14:34:10,Other (e.g.) corporate,Remote,P4,Finance,10,3,2,Yes,6.44,Masters,107500,16500,3 - Ambivalent,,Yes
+2/23/2026 14:38:33,Other (e.g.) corporate,Tucson ,P2,,,12,5,Yes,3.17,Bachelors,94500,6700,3 - Ambivalent,,Yes
+2/23/2026 14:39:51,Collins Aerospace,remote ,p3,supply chain ,6,4,4,Yes,2.8,"Bachelors, Masters",103000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/23/2026 14:40:48,Pratt and Whitney,East Hartford ,P3,Engineering,4,4,1,Yes,3.43,"Bachelors, Masters",109300,0,4 - Happy,,No - my position is not eligible for a bonus
+2/23/2026 14:41:10,Raytheon,McKinney,P4,DT,16,,9,Yes,3.1,Bachelors,186686,14372,4 - Happy,,Yes
+2/23/2026 14:48:49,Raytheon,"El Segundo, CA",P3,SEIT,8,6,4,Yes,3.09,Masters,150026,9500,3 - Ambivalent,"2025 Tech Honors, Optical SME",Yes
+2/23/2026 14:57:55,Collins Aerospace,,,Engineering,4,4,0,Yes,4.7,Bachelors,,,4 - Happy,,No - my position is not eligible for a bonus
+2/23/2026 15:14:50,Collins Aerospace,Cedar Rapids,P2,Software Engineer,2,4,2,Yes,3.5,"Bachelors, Masters",117307.69,0,2 - Unhappy,,No - my position is not eligible for a bonus
+2/23/2026 15:21:39,Pratt and Whitney,East Hartford,P4,Engineering,8,8,3,Yes,3.2,"Bachelors, Masters",135000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/23/2026 15:22:47,Raytheon,Remote MA,P4,Engineering,9,1,1,Yes,3.1,Bachelors,154650,9057,4 - Happy,,Yes
+2/23/2026 15:31:12,Raytheon,Tucson,P2,Operations,3,3,0,Yes,3,Bachelors,93527,5700,3 - Ambivalent,,Yes
+2/23/2026 16:21:34,Collins Aerospace,Iowa,P5,Product Line,21,21,5,Yes,4,Bachelors,180000,38000,4 - Happy,,Yes
+2/23/2026 16:40:14,Raytheon,Remote,P5,Engineering,28,2,1,Yes,3.1,Bachelors,183500,18000,5 - Estatic,,Yes
+2/23/2026 16:40:42,Collins Aerospace,Cedar Rapids,P2,Engineering,3,3,1,Yes,3.5,Bachelors,94500,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/23/2026 16:45:42,Collins Aerospace,,P4,Engineering,15,,,Yes,3.3,"Bachelors, Masters",150000,,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/23/2026 16:48:41,Collins Aerospace,Riverside,R1,Ops,2,3,1,Yes,3,Bachelors,74300,0,2 - Unhappy,,No - my position is not eligible for a bonus
+2/23/2026 16:56:05,Collins Aerospace,Remote,P4,Supply chain,20,,,Yes,3.1,Bachelors,143000,9860,4 - Happy,,Yes
+2/23/2026 16:57:00,Collins Aerospace,Remote,P4,Dt,11,7,4,Yes,3.5,Bachelors,,,2 - Unhappy,,No - my position is not eligible for a bonus
+2/23/2026 16:57:10,Raytheon,"Aurora, CO",P2,Engineering,5,3,3,Yes,2.5,Bachelors,102000,5400,2 - Unhappy,,Yes
+2/23/2026 16:57:46,Pratt and Whitney,East Hartford,P4,Engineering,8,8,1,Yes,5,"Bachelors, Masters",134800,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/23/2026 17:13:12,Raytheon,Remote,M5,Procurement,15,4,0,Yes,5.35,"Bachelors, Masters",146000,14500,5 - Estatic,,Yes
+2/23/2026 17:52:11,Raytheon,Marlborough,P3,Engineering,19,5,5,Yes,3,Bachelors,130000,7300,2 - Unhappy,,Yes
+2/23/2026 18:38:19,Raytheon,FL,M3,HR,14,4,1,Yes,5,None,107000,7500,4 - Happy,,Yes
+2/23/2026 18:43:04,Pratt and Whitney,East Hartford,P3,Engineering,8,4,2,Yes,3,Bachelors,112000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/23/2026 19:01:32,Collins Aerospace,Cedar Rapids,P5,Engineering,19,19,3,Yes,3.2,Bachelors,157896,32130,3 - Ambivalent,,Yes
+2/23/2026 19:10:14,Collins Aerospace,Remote,P3,LCC,6,0,0,No - too recent of a hire,0,Bachelors,105000,0,1 - Terrible,,No - my position is not eligible for a bonus
+2/23/2026 19:11:19,Raytheon,Tucson,P3,Engineering,7,3,0,Yes,3.5,Bachelors,126270,8100,3 - Ambivalent,,Yes
+2/23/2026 19:18:41,Collins Aerospace,Richardson,P4,Cybersecurity ,8,5,0,"No - received a promotion ""inclusive og merit""",1,"Bachelors, Masters",134300,6992,5 - Estatic,"Transferred from Raytheon to Collins in January. Contract stated I was ineligible for merit this year, but somehow was given a little something. Very appreciative of this gesture from my leadership. ",No - my position is not eligible for a bonus
+2/23/2026 19:25:09,Raytheon,Remote,P6,PMO,14,14,6,Yes,3.21,"Bachelors, Masters",210500,72000,5 - Estatic,,Yes
+2/23/2026 19:28:06,Raytheon,Louisville,P3,Engineering,9,,2,Yes,3.6,Bachelors,121000,7150,3 - Ambivalent,,Yes
+2/23/2026 19:28:47,Raytheon,Tucson,P3,Engineering,7,7,2,Yes,5.5,"Bachelors, Masters",123300,8250,4 - Happy,,Yes
+2/23/2026 19:30:26,Pratt and Whitney,OKC,P5,General Management,9,3,1,Yes,4,"Bachelors, Masters",156000,34400,5 - Estatic,,Yes
+2/23/2026 19:33:27,Collins Aerospace,Chula Vista,P1,Engineering,2,2,2,Yes,3,Bachelors,100499,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/23/2026 19:56:38,Collins Aerospace,Richardson ,P4,Engineering,10,4,1,Yes,4,"Bachelors, Masters",154747,0,4 - Happy,,No - my position is not eligible for a bonus
+2/23/2026 19:57:48,Raytheon,Tewksbury,P2,Engineering,2,2,0,"No - received a promotion ""inclusive og merit""",0,Bachelors,101000,2500,3 - Ambivalent,,Yes
+2/23/2026 20:09:01,Collins Aerospace,Cedar Rapids,P5,Engineering,22,10,5,Yes,4.7,"Bachelors, Masters",171091,35051,5 - Estatic,After <2% raises the past two years my manager is trying to recoup me from our previous departmental “administration”,Yes
+2/23/2026 20:21:03,Other (e.g.) corporate,"Arlington, VA",P7,,25,,,Yes,3,"Bachelors, Masters",267000,103000,4 - Happy,,Yes
+2/23/2026 20:34:49,Raytheon,Tucson,P4,Engineering ,18,2,2,Yes,3.9,"Bachelors, Masters",168300,12000,4 - Happy,,Yes
+2/23/2026 20:36:27,Raytheon,El Segundo ,P4,Engineering ,25,25,8,Yes,2.93,Masters,200000,14650,2 - Unhappy,,Yes
+2/23/2026 20:53:01,Collins Aerospace,,P3,,6,3,3,Yes,3.3,None,128000,7500,3 - Ambivalent,,Yes
+2/23/2026 21:05:02,Collins Aerospace,Remote,P6,Engineering,20,12,1,Yes,3,"Bachelors, Masters",240000,65000,4 - Happy,,Yes
+2/23/2026 21:14:55,Collins Aerospace,UAE,P5,Ops/Supply Chain,14,9,1,Yes,3.9,"Bachelors, Masters",169000,30000,4 - Happy,,Yes
+2/23/2026 21:18:23,Collins Aerospace,Remote,P3,Digital Technology,4,4,1,Yes,3,"Bachelors, Masters",134000,7350,3 - Ambivalent,,Yes
+2/23/2026 21:28:01,Raytheon,,M7,OSC,25,6,1,Yes,3,Bachelors,245000,81000,4 - Happy,,Yes
+2/23/2026 21:53:41,Raytheon,,P2,Engineering,4,4,2,Yes,2.7,Bachelors,104000,,2 - Unhappy,,Yes
+2/23/2026 22:16:34,Raytheon,Tucson ,M5,Engineering ,12,7,0,Yes,4,"Bachelors, Masters",198000,17000,4 - Happy,,Yes
+2/23/2026 22:16:38,Raytheon,Tucson Az ,P2,Engineering ,3,3,1,Yes,4,"Bachelors, 6 weeks from masters",98500,6500,4 - Happy,Probably leaving in a month so was happy with the big bonus tbh. ,Yes
+2/23/2026 22:16:44,Raytheon,AZ,P2,Engineering ,,0,0,Yes,1.5,Bachelors,111650,2363.7,4 - Happy,,Yes
+2/23/2026 23:39:12,Raytheon,Tucson,P3,Ops/Supply Chain,20,3,4,Yes,2.7,Bachelors,133300,7400,4 - Happy,,Yes
+2/24/2026 1:59:24,Other (e.g.) corporate,Remote,P4,Communications,12,11,5,Yes,3.22,Masters,131000,10500,4 - Happy,,Yes
+2/24/2026 4:36:08,Pratt and Whitney,Asheville ,P4,OpX,8,2,0,Yes,3,Bachelors,123600,14600,4 - Happy,,Yes
+2/24/2026 5:05:49,Pratt and Whitney,CT,R,Ops,1,1,0,No - too recent of a hire,,Bachelors,71000,,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/24/2026 5:08:26,Raytheon,McKinney,P4,Quality Engineering,8,5,0,Yes,2.91,Bachelors,122850,7980,3 - Ambivalent,Prorated bonus - started P4 mid year,Yes
+2/24/2026 5:31:35,Raytheon,Remote,P3,Finance,5,3,1,Yes,3,Bachelors,90125,5054,3 - Ambivalent,,Yes
+2/24/2026 5:42:22,Raytheon,Sydney,P2,Engineering,4,4,1,Yes,3.1,Bachelors,98152,5788,3 - Ambivalent,,Yes
+2/24/2026 5:46:55,Collins Aerospace,Cedar Rapids,M6,Engineering,18,18,3,Yes,3,"Bachelors, Masters",205000,49000,4 - Happy,,Yes
+2/24/2026 7:22:45,Collins Aerospace,Richardson,P2,Engineering,3,3,0,Yes,3.2,Bachelors,100000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/24/2026 7:23:43,Raytheon,McKinney,P3,Engineering,6,6,1,Yes,3.3,"Bachelors, Masters",106943,6672,3 - Ambivalent,,Yes
+2/24/2026 7:32:34,Pratt and Whitney,"North Berwick, ME",P1,Engineering,1,1,1,"No - received a promotion ""inclusive og merit""",,Bachelors,82000,,3 - Ambivalent,,No - too recent of a hire
+2/24/2026 7:37:36,Collins Aerospace,Marlborough ,P5,Engineering,21,21,3,Yes,3,Bachelors,185000,16500,2 - Unhappy,It's a living,Yes
+2/24/2026 7:49:00,Collins Aerospace,Iowa,P3,Engineering,5,3,0,Yes,1.5,Bachelors,123000,0,4 - Happy,,No - my position is not eligible for a bonus
+2/24/2026 8:04:44,Raytheon,Remote ,P2,Engineering ,15,5,5,Yes,2.8,Bachelors,84567,4751,2 - Unhappy,Fine with the bonus very unhappy about raise it has been my lowest so far ,Yes
+2/24/2026 8:37:06,Pratt and Whitney,East Hartford,P3,Engineering,6,3,1,Yes,3.5,Bachelors,102500,0,4 - Happy,,No - my position is not eligible for a bonus
+2/24/2026 8:48:56,Collins Aerospace,Florida,P3,Engineering,5,3,0,Yes,6,Bachelors,114230,6780.52,5 - Estatic,,Yes
+2/24/2026 8:50:09,Collins Aerospace,Cedar Rapids,P3,Engineering,6,6,1,Yes,3.5,Bachelors,109700,,4 - Happy,,No - my position is not eligible for a bonus
+2/24/2026 8:54:43,Raytheon,Tucson,M4,Engineering,26,7,4,Yes,4.6,Bachelors,176900,14400,4 - Happy,,Yes
+2/24/2026 9:09:26,Collins Aerospace,Florida,P3,Engineering,5,3,0,Yes,6,Bachelors,114230,6780.52,5 - Estatic,,Yes
+2/24/2026 9:09:28,Pratt and Whitney,East Hartford,P3,Engineering,9,2,2,Yes,3.76,Masters,112000,0,4 - Happy,,No - my position is not eligible for a bonus
+2/24/2026 9:26:56,Raytheon,McKinney ,P4,OSC,10,3,1,Yes,3,None,115000,7300,3 - Ambivalent,,Yes
+2/24/2026 9:28:20,Raytheon,McKinney,P2,Engineering,4,3,1,Yes,3,Bachelors,98000,4000,3 - Ambivalent,,Yes
+2/24/2026 9:28:23,Pratt and Whitney,West Virginia,P2,Customer Service,3,3,0,Yes,3.5,Bachelors,79000,5300,3 - Ambivalent,,Yes
+2/24/2026 9:43:26,Raytheon,Tucson,P3,Engineering ,7,4,4,Yes,3.8,"Bachelors, Masters",129000,8400,4 - Happy,,Yes
+2/24/2026 9:50:46,Raytheon,Tucson,M4,Engineering,11,11,0,Yes,3.95,"Bachelors, Masters",,9790,4 - Happy,,Yes
+2/24/2026 9:53:39,Collins Aerospace,CT,P3,Engineering,3,3,0,"No - received a promotion ""inclusive og merit""",,"Bachelors, Masters",107000,0,3 - Ambivalent,Merit 3% + Promotion 10%,No - my position is not eligible for a bonus
+2/24/2026 10:03:48,Pratt and Whitney,Oklahoma City,P3,Engineering ,6,3,3,Yes,3.23,Bachelors,111800,13300,4 - Happy,,Yes
+2/24/2026 10:04:15,Raytheon,Andover,P4,Engineering,11,1,1,Yes,2.85,Bachelors,156000,11000,3 - Ambivalent,,Yes
+2/24/2026 10:10:17,Other (e.g.) corporate,Remote,P3,,15,10,3,Yes,6,Bachelors,115000,0,4 - Happy,,No - my position is not eligible for a bonus
+2/24/2026 10:08:54,Collins Aerospace,Windsor locks,P3,Ops,10,6,1,Yes,3,Bachelors,107000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/24/2026 10:17:08,Raytheon,McKinney ,P5,Supply Chain,10,0,0,Yes,3,Bachelors,159650,0,3 - Ambivalent,New employee. Suspect low pay relative to same-grade peers. Uncertain about how HR reconciles salary and experience relative to peers. ,No - too recent of a hire
+2/24/2026 10:18:18,Raytheon,Tucson,P3,Engineering,7,0,0,Yes,2.1,Bachelors,132730,6280,3 - Ambivalent,,Yes
+2/24/2026 10:50:27,Other (e.g.) corporate,,M6,,,,,Yes,3,"Bachelors, Masters",180000,50000,4 - Happy,,Yes
+2/24/2026 10:58:29,Collins Aerospace,Cedar Rapids,P3,Engineering,8,8,1,Yes,4.25,Bachelors,115000,0,4 - Happy,,No - my position is not eligible for a bonus
+2/24/2026 10:59:28,Pratt and Whitney,East Hartford,P4,Engineering - Professional,15,11,2,Yes,3.35,Bachelors,117100,0,4 - Happy,,No - my position is not eligible for a bonus
+2/24/2026 11:19:03,Collins Aerospace,,P4,Engineering,16,12,2,Yes,2.9,Bachelors,126000,0,2 - Unhappy,,No - my position is not eligible for a bonus
+2/24/2026 11:42:55,Collins Aerospace,Iowa,T5,Engineering ,23,7,7,Yes,3.2,Trade school. ,80000,0,1 - Terrible,,No - my position is not eligible for a bonus
+2/24/2026 11:42:57,Raytheon,Andover,P3,Engineering,6,6,2,Yes,4.5,Masters,108000,6500,3 - Ambivalent,,Yes
+2/24/2026 11:55:27,Collins Aerospace,Cedar Rapid,P],Engineering,2,2,0,"No - received a promotion ""inclusive og merit""",0,Bachelors,100400,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/24/2026 11:56:23,Raytheon,Remote,P3,Ops,5,2,0,Yes,5,Bachelors,105000,7000,4 - Happy,,Yes
+2/24/2026 12:07:51,Raytheon,Tewksbury,P2,Engineering,4,4,1,Yes,3,"Bachelors, Masters",100000,7000,3 - Ambivalent,,Yes
+2/24/2026 12:17:26,Collins Aerospace,Remote,P3,Supply Chain,5,5,0,Yes,3,Masters,92700,0,4 - Happy,Got promoted at the end of 2025 and still got merit increase ,No - my position is not eligible for a bonus
+2/24/2026 12:24:25,Raytheon,McKinney,P5,Engineering,25,25,5,Yes,3.3,Masters,184400,17257,4 - Happy,,Yes
+2/24/2026 12:44:22,Collins Aerospace,Remote,P3,Engineering,10,10,4,Yes,3,Bachelors,104313,0,2 - Unhappy,,No - my position is not eligible for a bonus
+2/24/2026 12:46:34,Pratt and Whitney,East Hartford,P3,Engineering,8,4,2,Yes,3.1,Masters,106000,0,1 - Terrible,,No - my position is not eligible for a bonus
+2/24/2026 12:48:23,Collins Aerospace,Remote,P4,Engineering,10,2,2,Yes,4.3,Bachelors,145000,0,5 - Estatic,,No - my position is not eligible for a bonus
+2/24/2026 12:53:12,Collins Aerospace,,P3,,,,,Yes,,,,,,,No - my position is not eligible for a bonus
+2/24/2026 13:10:03,Collins Aerospace,"Cedar Rapids, Iowa",T5,Engineering,21,17,3,Yes,3.1,None,87000,0,2 - Unhappy,,No - my position is not eligible for a bonus
+2/24/2026 13:13:40,Pratt and Whitney,East Hartford,P1,Engineering,1,1,1,Yes,3.06,Bachelors,88100,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/24/2026 13:16:18,Collins Aerospace,Remote,P3,Finance,4,3,0,Yes,3.5,Masters,93150,6000,4 - Happy,,Yes
+2/24/2026 13:32:20,Raytheon,Remote,P1,Engineering,4,2,2,Yes,3,Bachelors,86300,4600,4 - Happy,,Yes
+2/24/2026 13:51:43,Raytheon,Remote,P3,QMA,4,4,0,Yes,3,"Bachelors, Masters",103000,6200,4 - Happy,,Yes
+2/24/2026 13:59:52,Raytheon,McKinney,P2,Ops,3,6,0,Yes,0.035,"Bachelors, Masters",88953,0.07,4 - Happy,,Yes
+2/24/2026 14:02:47,Raytheon,Tucson ,P2,Engineering,3,3,3,Yes,3,"Bachelors, Masters",110000,6500,4 - Happy,,Yes
+2/24/2026 14:37:56,Pratt and Whitney,WPB,P4,Engineering,12,2,2,Yes,2.69,"Bachelors, Masters",141000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/24/2026 14:54:02,Other (e.g.) corporate,Remote,M6,Enterprise Services ,20,5,0,"No - received a promotion ""inclusive og merit""",0,"Bachelors, Masters",215000,55000,4 - Happy,,Yes
+2/24/2026 15:03:20,Collins Aerospace,Monroe,T3,,14,8,5,Yes,3.1,None,70400,,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/24/2026 15:08:09,Raytheon,Mckinney,P4,engineering,,18,5,Yes,3,Bachelors,135000,3000,2 - Unhappy,,Yes
+2/24/2026 15:14:01,Pratt and Whitney,Hartford,P2,Engineering,3,2,2,Yes,4.26,"Bachelors, Masters",92900,0,5 - Estatic,,No - my position is not eligible for a bonus
+2/24/2026 15:29:11,Pratt and Whitney,East Hartford,P3,Engineering,6,4,2,Yes,3.8,"Bachelors, Masters",106500,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/24/2026 15:39:51,Collins Aerospace,"Seattle, Washington",M4,Engineering,10,5,5,Yes,4,Masters,100000,5000,1 - Terrible,"I'm quite satisfied with the raise and bonus this year, although there's always room for improvement.
+
+By the way, we've been using surveyswap.io to get respondents. You fill in surveys and get responses back. Perhaps it's also helpful to you. Anyway, good luck!",Yes
+2/24/2026 16:02:06,Raytheon,Forest ,P2,Cybersecurity ,6,1,1,Yes,2.8,Bachelors,92520,4452,1 - Terrible,Lowest merit raise I have ever received. ,Yes
+2/24/2026 16:10:49,Raytheon,Tucson,P2,Engineering,4,4,1,Yes,2.4,Bachelors,93293.17,5312.17,2 - Unhappy,,Yes
+2/24/2026 16:21:28,Pratt and Whitney,East Hartford ,P3,Engineering ,4,4,3,Yes,4,Masters,122000,,2 - Unhappy,,No - my position is not eligible for a bonus
+2/24/2026 16:43:58,Raytheon,Remote,P3,Engineering,7,7,2,Yes,4,Bachelors,108500,7600,4 - Happy,,Yes
+2/24/2026 16:49:36,Raytheon,Andover,P1,Quality ,1,1,1,Yes,5.5,Bachelors,78000,4250,2 - Unhappy,,Yes
+2/24/2026 16:50:29,Collins Aerospace,Lenexa,P2,Ops,3,3,3,Yes,3.8,Masters,101400,0,4 - Happy,,No - my position is not eligible for a bonus
+2/24/2026 16:51:42,Raytheon,Tucson ,P1,Engineering,4,2,2,Yes,2.7,Bachelors,101000,6100,2 - Unhappy,"I've had a promotion dangling in front of me for a year, but still no promo",Yes
+2/24/2026 16:53:15,Collins Aerospace,Cedar Rapids,P2,Engineering,2,2,0,Yes,2.94,Bachelors,98000,0,4 - Happy,,No - my position is not eligible for a bonus
+2/24/2026 17:07:11,Raytheon,Richardson,P3,Engineering,18,6,2,Yes,4,"Bachelors, Masters",118375,8315,3 - Ambivalent,,Yes
+2/24/2026 17:15:18,Pratt and Whitney,East Hartford,P4,Engineering,9,9,0,Yes,3,"Bachelors, Masters",129000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/24/2026 17:19:20,Raytheon,Tucson ,P3,Engineering ,6,3,1,Yes,2.5,"Bachelors, Masters",123000,6000,3 - Ambivalent,,Yes
+2/24/2026 17:30:05,Raytheon,El Segundo,P3,Engineering,6,3,1,Yes,3.1,Masters,139185,8166,3 - Ambivalent,,Yes
+2/24/2026 17:41:12,Raytheon,Tucson,P2,Engineering (MSA),,3,3,Yes,2.9,Masters,103000,6000,3 - Ambivalent,"The reasoning behind the raise made a little sense, but was still a let down. Happy with my bonus amount.",Yes
+2/24/2026 17:42:02,Raytheon,Tucson ,P3,ISSO,5,3,2,Yes,3,Masters,117500,6950,2 - Unhappy,,Yes
+2/24/2026 17:48:42,Other (e.g.) corporate,Remote,P4,Enterprise Services,5,5,0,Yes,3,Masters,155000,5000,4 - Happy,,Yes
+2/24/2026 18:05:03,Collins Aerospace,Cedar Rapids,P4,Engineering,7,0,0,Yes,2,Masters,140500,0,2 - Unhappy,,No - my position is not eligible for a bonus
+2/24/2026 18:06:20,Raytheon,Remote,P3,Finance,10,10,1,Yes,3,Bachelors,107200,6500,3 - Ambivalent,,Yes
+2/24/2026 18:22:39,Raytheon,Tucson,P3,Engineering,9,2,2,Yes,2.46,Bachelors,142000,7000,2 - Unhappy,,Yes
+2/24/2026 18:33:43,Collins Aerospace,Remote,P5,Engineering,14,12,,Yes,4,Bachelors,175000,36500,4 - Happy,,Yes
+2/24/2026 18:34:05,Raytheon,Remote,P2,Ops/Supply Chain,5,2,2,Yes,2.75,Masters,82500,4300,2 - Unhappy,Thinking in underlaid for a P2,Yes
+2/24/2026 18:37:44,Collins Aerospace,Remote,P3,Engineering,10,10,3,Yes,3,Bachelors,120,,2 - Unhappy,,No - my position is not eligible for a bonus
+2/24/2026 18:43:48,Raytheon,Tucson,P3,Engineering,9,3,3,Yes,4.5,Phd,144000,9200,4 - Happy,,Yes
+2/24/2026 18:46:49,Pratt and Whitney,East Hartford,P3,Engineering,5,2,2,Yes,3.3,"Bachelors, Masters, Phd",123000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/24/2026 18:55:29,Collins Aerospace,Winston Salem,P1,Engineering,0,0,0,Yes,3,Bachelors,89000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/24/2026 19:09:04,Raytheon,Tucson,P1,Engineering,2,2,2,Yes,3.6,Bachelors,88823,5890,3 - Ambivalent,,Yes
+2/24/2026 19:15:22,Collins Aerospace,Cedar Rapids,P2,Engineering,5,1,1,Yes,3.9,Bachelors,107000,0,4 - Happy,,No - my position is not eligible for a bonus
+2/24/2026 19:20:49,Pratt and Whitney,East Hartford,P2,Engineering,3,3,1,Yes,3.18,"Bachelors, Masters",100100,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/24/2026 19:21:17,Pratt and Whitney,East Hartford,P5,Program Management,8,8,1,Yes,3.5,"Bachelors, Masters",158500,21500,4 - Happy,,Yes
+2/24/2026 19:27:38,Collins Aerospace,Cedar Rapids,P4,Engineering,9,9,1,Yes,2.8,,147780,0,2 - Unhappy,,No - my position is not eligible for a bonus
+2/24/2026 19:53:55,Collins Aerospace,Cedar Rapids,P2,Engineering,5,5,3,Yes,3.1,"Bachelors, Masters",119100,0,2 - Unhappy,,No - my position is not eligible for a bonus
+2/24/2026 19:56:13,Raytheon,Remote,P3,Ops/Supply Chain,6,6,6,Yes,3,"Bachelors, Masters",116000,6000,2 - Unhappy,,Yes
+2/24/2026 20:05:37,Raytheon,Tewksbury,P3,Engineering,7,7,2,Yes,2.6,"Bachelors, Masters",120349.8,6451.5,3 - Ambivalent,,Yes
+2/24/2026 20:19:27,Raytheon,remote,p6,engineering lead,40,19,7,Yes,3,Bachelors,234096,76058,4 - Happy,,Yes
+2/24/2026 20:22:27,Raytheon,,P2,Engineering,4,4,2,Yes,4,Bachelors,98850,6885,5 - Estatic,,Yes
+2/24/2026 20:25:36,Pratt and Whitney,East Hartford,P4,Engineering,12,8,3,Yes,2.71,Masters,141000,,2 - Unhappy,,No - my position is not eligible for a bonus
+2/24/2026 20:28:59,Collins Aerospace,Cedar Rapids,P5,Engineering,20,17,5,Yes,6,"Bachelors, Masters",196500,41500,5 - Estatic,,Yes
+2/24/2026 20:37:12,Pratt and Whitney,CT,P5,Program,12,10,2,Yes,3,Masters,156800,33372,5 - Estatic,,Yes
+2/24/2026 20:55:20,Pratt and Whitney,Middletown,P3,Engineering,5,3,2,Yes,3.04,"Bachelors, Masters",108500,0,2 - Unhappy,,No - my position is not eligible for a bonus
+2/24/2026 20:57:01,Other (e.g.) corporate,Remote ,P5,HR,17,6,3,Yes,3,Masters,158900,39000,4 - Happy,,Yes
+2/24/2026 21:04:54,Raytheon,Plano,P3,Engineering,12,5,2,Yes,3,Bachelors,120000,7250,3 - Ambivalent,,Yes
+2/24/2026 21:08:01,Pratt and Whitney,"East Hartford, CT ",P5,Program Office ,15,8,0,"No - received a promotion ""inclusive og merit""",,"Bachelors, Masters",147000,0,4 - Happy,,"No. P4 last year, and at PW that = no bonus"
+2/24/2026 21:11:07,Collins Aerospace,Cedar Rapids,P2,Engineering,4,4,1,Yes,2.15,Bachelors,95000,0,2 - Unhappy,,No - my position is not eligible for a bonus
+2/24/2026 21:17:48,Raytheon,"Portsmouth, RI",P3,Engineering,11,6,2,Yes,2.9,"Bachelors, Masters",147686,8876,4 - Happy,,Yes
+2/24/2026 21:34:06,Raytheon,Tucson,P1,Engineering,4,4,4,Yes,3.6,Bachelors,88000,5700,4 - Happy,,Yes
+2/24/2026 21:45:21,Raytheon,Marlborough,P4,Engineering,6,6,0,Yes,2.8,"Bachelors, Masters",143920,9643.05,3 - Ambivalent,,Yes
+2/24/2026 22:13:34,Collins Aerospace,Remote,M6,DT,15,7,2,Yes,3.2,"Bachelors, Masters",219000,60000,4 - Happy,,Yes
+2/24/2026 22:15:44,Raytheon,Tucson,P4,Engineering ,13,3,3,Yes,3.4,Bachelors,168000,12400,4 - Happy,,Yes
+2/24/2026 22:21:29,Raytheon,Tucson,P2,Engineering ,5,5,2,Yes,3.2,Bachelors,93200,5650,2 - Unhappy,,
+2/24/2026 23:00:25,Raytheon,Tucson,P1,Engineering,3,3,3,Yes,8.1,Bachelors,89000,5600,3 - Ambivalent,Wanted a promotion,Yes
+2/25/2026 4:56:02,Raytheon,Tewksbury,P3,Engineering,8,7,0,Yes,3.4,Bachelors,126000,8000,4 - Happy,,Yes
+2/25/2026 5:32:19,Raytheon,Andover,P4,Engineering ,21,11,4,Yes,3.6,"Bachelors, Masters",168000,12850,4 - Happy,,Yes
+2/25/2026 5:53:38,Raytheon,Tucson,P3,Finance,5,2,2,Yes,3.47,Bachelors,111900,7000,5 - Estatic,,Yes
+2/25/2026 6:07:34,Raytheon,Remote,P4,Engineering ,11,6,3,Yes,4,"Bachelors, Masters",150972,11584,5 - Estatic,,Yes
+2/25/2026 6:51:30,Collins Aerospace,Rockford,P2,Engineering,2,2,2,Yes,3,"Bachelors, Masters",98300,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/25/2026 6:59:15,Raytheon,massachusetts,P2,LCE sustainment,15,3,3,Yes,2,,89200,4000,2 - Unhappy,,Yes
+2/25/2026 7:02:41,Raytheon,SC remote,P3,Engineering,8,8,3,Yes,3.7,Bachelors,107236,6916,4 - Happy,Better raise and bonus than last year ,Yes
+2/25/2026 7:56:48,Raytheon,Tucson,P1,Engineering,2,2,2,Yes,3.5,Bachelors,83232,5217,3 - Ambivalent,,Yes
+2/25/2026 7:59:33,Raytheon,Portsmouth,P1,Mechanical Engineering,3,3,3,Yes,4,Bachelors,86000,5500,3 - Ambivalent,,Yes
+2/25/2026 8:02:29,Collins Aerospace,El Segundo ,P4,Engineering,8,7,3,Yes,4.1,"Bachelors, Masters",174000,13700,3 - Ambivalent,,Yes
+2/25/2026 8:05:13,Raytheon,New Mexico,P4,Quality,7,2,0,Yes,2.8,"Bachelors, Masters",140000,9275,4 - Happy,,Yes
+2/25/2026 8:10:58,Collins Aerospace,"Sterling, VA",P1,Engineering,1,1,1,Yes,4,Bachelors,106300,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/25/2026 8:16:11,Collins Aerospace,New York,P2,Engineering ,2,2,1,Yes,3,Bachelors,98345,0,4 - Happy,,No - my position is not eligible for a bonus
+2/25/2026 8:39:30,Other (e.g.) corporate,Remote,P5,Finance,12,6,4,Yes,3,Masters,180000,38000,4 - Happy,,Yes
+2/25/2026 8:44:00,Collins Aerospace,Connecticut ,P3,Engineering ,7,7,0,Yes,2.7,"Bachelors, Masters",113000,0,5 - Estatic,,No - my position is not eligible for a bonus
+2/25/2026 8:46:35,Other (e.g.) corporate,Remote,P5,Engineering,15,3,3,Yes,3.9,Phd,220000,27000,4 - Happy,,Yes
+2/25/2026 8:49:09,Collins Aerospace,,p1,engineering,2,2,2,Yes,2,Bachelors,,,2 - Unhappy,,No - my position is not eligible for a bonus
+2/25/2026 8:56:03,Collins Aerospace,Remote,P2,Digital Technology,5,5,2,Yes,3.01,"Bachelors, Masters",82200,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/25/2026 9:13:09,Raytheon,Remote,P5,Supply Chain,28,17,4,Yes,3.07,Bachelors,171414,15166,3 - Ambivalent,,Yes
+2/25/2026 9:13:25,Raytheon,Remote (MA),P3,Engineering,6,6,2,Yes,3.3,"Bachelors, Masters",111784,6316,3 - Ambivalent,,Yes
+2/25/2026 9:39:22,Pratt and Whitney,Remote,P3,Ops/supply Chain,8,8,3,Yes,1.8,Masters,104500,0,1 - Terrible,,No - my position is not eligible for a bonus
+2/25/2026 9:48:27,Collins Aerospace,Remote,P3,Supply chain,12,4,4,Yes,3.2,Masters,129300,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/25/2026 9:54:10,Raytheon,Remote,P3,Engineering ,7,7,3,Yes,2.5,Masters,96320.27,5427.77,2 - Unhappy,My SH said the raises this year were actively hostile towards remote workers.,Yes
+2/25/2026 10:07:04,Raytheon,Tucson,P3,Engineering,5,5,2,Yes,17.9,"Bachelors, Masters",124361,7196,3 - Ambivalent,,Yes
+2/25/2026 10:12:31,Collins Aerospace,Cedar Rapids,P2,Engineering,4,4,3,Yes,3,Bachelors,101000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/25/2026 10:26:50,Raytheon,Andover,P5,PMO,19,15,6,Yes,4.2,"Bachelors, Masters",182000,15700,4 - Happy,,Yes
+2/25/2026 11:22:36,Pratt and Whitney,Asheville,P4,Quality,7,7,2,Yes,4,"Bachelors, Masters",16000,16000,3 - Ambivalent,,Yes
+2/25/2026 11:28:49,Pratt and Whitney,Ashevillr,P4,Quality,7,7,2,Yes,4,"Bachelors, Masters",116000,16000,3 - Ambivalent,,Yes
+2/25/2026 11:33:21,Raytheon,"Aurora, CO",P3,Ops/Supply Chain,10,2,0,Yes,2.8,Bachelors,96500,5500,3 - Ambivalent,,Yes
+2/25/2026 11:49:39,Collins Aerospace,Cedar Rpaids,P5,Engineering,19,16,0,Yes,3.12,Bachelors,171000,19000,4 - Happy,AIP was half because got P5 in June 25,Yes
+2/25/2026 11:55:25,Collins Aerospace,Cedar Rapids,P3,Ops,14,6,1,Yes,2.88,Bachelors,103000,0,2 - Unhappy,,No - my position is not eligible for a bonus
+2/25/2026 11:56:41,Pratt and Whitney,OKC,P1,Engineering,2,0,0,Yes,6,"Bachelors, Masters",82150,13500,4 - Happy,,Yes
+2/25/2026 12:54:47,Raytheon,El segundo ,P2,engineering ,6,7,3,Yes,3.17,Bachelors,108161.64,6883.88,3 - Ambivalent,,Yes
+2/25/2026 13:04:06,Raytheon,El Segundo ,P3,Engineering,6,6,3,Yes,3.32,"Bachelors, Masters",139468,9151,3 - Ambivalent,,Yes
+2/25/2026 13:35:44,Raytheon,Dallas,P2,Engineering,4,3,1,Yes,2.8,Bachelors,91000,5000,2 - Unhappy,,Yes
+2/25/2026 13:39:22,Collins Aerospace,North Carolina,P3,Engineering,7,7,1,Yes,3.5,Bachelors,99360,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/25/2026 13:44:56,Raytheon,Remote,P2,,,,,Yes,5.17,Bachelors,89200,5300,4 - Happy,,Yes
+2/25/2026 13:50:00,Pratt and Whitney,,P5,,10,,,Yes,4,"Bachelors, Masters",180000,30000,4 - Happy,,Yes
+2/25/2026 13:50:02,Pratt and Whitney,"East Hartford, CT",P3,Engineering,11,11,1,Yes,2.72,Masters,102100,0,2 - Unhappy,,No - my position is not eligible for a bonus
+2/25/2026 14:10:54,Collins Aerospace,Remote,P3,Engineering,6,6,2,Yes,4.5,Masters,113500,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/25/2026 14:25:29,Collins Aerospace,Remote,P4,Contracts,14,0,0,Yes,2,Masters,136650,0,3 - Ambivalent,4 months in,No - my position is not eligible for a bonus
+2/25/2026 14:30:55,Other (e.g.) corporate,,P2,Engineering,1,1,1,Yes,4.35,"Bachelors, Masters",113000,10000,3 - Ambivalent,,Yes
+2/25/2026 14:40:08,Collins Aerospace,Warner Robins,P3,Field Engineer,11,3,3,Yes,1.8,Associates,125000,7064,2 - Unhappy,,Yes
+2/25/2026 14:40:43,Collins Aerospace,Cedar Rapids,P2,Engineering,3,3,1,Yes,2.75,Bachelors,105000,0,1 - Terrible,,No - my position is not eligible for a bonus
+2/25/2026 15:00:00,Other (e.g.) corporate,Remote,P5,Cyber,20,18,5,Yes,2.97,Bachelors,190500,18300,3 - Ambivalent,,Yes
+2/25/2026 15:15:28,Raytheon,El Segundo,P2,Engineering,6,6,4,Yes,3.42,Bachelors,109943.51,7061.38,3 - Ambivalent,,Yes
+2/25/2026 15:32:44,Other (e.g.) corporate,Remote,P4,DT,21,8,4,Yes,2.95,"Bachelors, Masters",143300,11400,5 - Estatic,,Yes
+2/25/2026 16:29:22,Raytheon,Remote,P3,Compliance,5,3,3,Yes,2.97,"Bachelors, Phd",119000,7000,4 - Happy,,Yes
+2/25/2026 16:33:39,Collins Aerospace,Cedar Rapids,P3,Engineering,6,6,1,Yes,3.18,Bachelors,113500,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/25/2026 16:49:04,Pratt and Whitney,East Hartford,P3,Engineering,10,8,4,Yes,2.95,Bachelors,111500,0,2 - Unhappy,,No - my position is not eligible for a bonus
+2/25/2026 17:07:08,Pratt and Whitney,CT,p4,engineering ,7,4,0,Yes,3.5,Bachelors,135000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/25/2026 17:17:07,Raytheon,Remote CA,P3,Engineering,8,5,2,Yes,3.2,Masters,132000,7400,3 - Ambivalent,Was told I got above-average for merit and bonus,Yes
+2/25/2026 17:24:21,Raytheon,Mck,P3,Reliability ,15,15,5,Yes,3.9,Bachelors,108000,6900,3 - Ambivalent,,Yes
+2/25/2026 17:37:45,Collins Aerospace,Melbourne,P3,Engineering,10,7,5,Yes,2.79,Masters,118000,0,1 - Terrible,,No - my position is not eligible for a bonus
+2/25/2026 17:43:41,Collins Aerospace,Cedar Rapids,P5,Engineering,15,15,1,Yes,2.85,Bachelors,169850,35100,3 - Ambivalent,,Yes
+2/25/2026 17:43:51,Collins Aerospace,Remote ,P3,PMO,15,6,2,Yes,2.5,Bachelors,105000,5000,2 - Unhappy,,Yes
+2/25/2026 18:03:14,Raytheon,Remote,P3,Ops/Supply Chain,10,3,3,Yes,3,"Bachelors, Masters",107400,6465,4 - Happy,"Standard raise, good bonus",Yes
+2/25/2026 18:13:15,Raytheon,Tucson,P2,Engineering,7,5,2,Yes,3,Bachelors,97000,5500,2 - Unhappy,,Yes
+2/25/2026 18:19:05,Raytheon,Tucson,P3,Engineering,7,7,4,Yes,5.6,"Bachelors, Masters",124000,7000,4 - Happy,,
+2/25/2026 18:19:16,Raytheon,Louisville,P4,Engineering,17,4,4,Yes,3.9,Bachelors,161000,13881,4 - Happy,,Yes
+2/25/2026 18:33:26,Pratt and Whitney,Remote,P5,Engineering ,9,6,1,Yes,3,,159500,17000,4 - Happy,,Yes
+2/25/2026 18:54:31,Raytheon,DFW,P4,Engineering ,10,6,1,Yes,4,Bachelors,145700,12700,4 - Happy,,Yes
+2/25/2026 19:17:36,Pratt and Whitney,Remote,P3,Engineering,11,9,4,Yes,3.05,Bachelors,112325,0,1 - Terrible,,No - my position is not eligible for a bonus
+2/25/2026 19:38:02,Collins Aerospace,St. Petersburg,P3,Engineering,8,0,0,No - too recent of a hire,0,Masters,110011,0,3 - Ambivalent,,No - too recent of a hire
+2/25/2026 19:38:05,Raytheon,,P5,Engineering,21,10,7,Yes,2.9,Masters,,,2 - Unhappy,,
+2/25/2026 20:08:17,Raytheon,Remote,P3,DT,28,1,1,Yes,4,None,132600,6605,5 - Estatic,,Yes
+2/25/2026 20:10:14,Raytheon,Aurora Colorado,P6,Software engineering,12,6,1,Yes,4,Bachelors,227000,52000,4 - Happy,"I was promoted mid year, so my bonus was prorated. If I had been a P6 all year, my bonus would have been $70-80K",Yes
+2/25/2026 20:26:33,Raytheon,McKinney,P2,Engineering,3,3,2,Yes,3.45,Bachelors,91500,5100,3 - Ambivalent,,Yes
+2/25/2026 20:40:01,Other (e.g.) corporate,Farmington,P4,ES,12,10,2,Yes,2.84,Masters,4300,0,2 - Unhappy,,No - my position is not eligible for a bonus
+2/25/2026 20:49:46,Raytheon,El Segundo,P3,Engineering,7,7,4,Yes,5.5,"Bachelors, Masters",140000,10000,4 - Happy,,Yes
+2/25/2026 20:55:01,Collins Aerospace,Burnsville,P3,,5,5,0,Yes,4.3,Bachelors,113000,,,,No - my position is not eligible for a bonus
+2/25/2026 21:05:02,Raytheon,remote,P3,finance,5,5,1,Yes,3.5,Masters,120,8000,4 - Happy,,Yes
+2/25/2026 21:21:59,Raytheon,Boston Area,P4,Engineering,18,18,5,Yes,2.8,Bachelors,190000,15000,3 - Ambivalent,,Yes
+2/25/2026 21:46:03,Collins Aerospace,Cedar Rapid,P3,Engineering,7,5,1,Yes,4,Bachelors,115000,0,4 - Happy,,No - my position is not eligible for a bonus
+2/25/2026 22:09:14,Collins Aerospace,Cedar rapids,P4,Engineering,18,9,3,Yes,3.4,"Bachelors, Masters",157891,0,4 - Happy,,No - my position is not eligible for a bonus
+2/25/2026 22:10:08,Raytheon,Aurora,P1,Engineering,2,2,2,Yes,3,Bachelors,88000,5200,1 - Terrible,,Yes
+2/25/2026 22:32:36,Raytheon,Tucson,P2,Engineering ,4,4,1,Yes,3.9,Bachelors,95000,6072,4 - Happy,,Yes
+2/25/2026 22:56:30,Raytheon,El Segundo,P4,Engineering,10,10,2,Yes,4.5,"Bachelors, Masters",152882,13000,,,Yes
+2/25/2026 23:47:20,Raytheon,El segundo,P4,Engineering,20,8,4,Yes,2.8,Masters,185000,13500,2 - Unhappy,,Yes
+2/26/2026 5:08:56,Raytheon,Tucson,P3,Ops,9,8,1,Yes,5.6,Bachelors,112000,7000,4 - Happy,,Yes
+2/26/2026 5:24:02,Pratt and Whitney,West Palm Beach,P2,Engineering,3,3,0,Yes,2.99,Bachelors,96600,0,3 - Ambivalent,Does not offset the absurd cost of living in South Florida,No - my position is not eligible for a bonus
+2/26/2026 5:28:12,Raytheon,,P6,Engineering ,23,22,2,Yes,3,Bachelors,214000,60000,4 - Happy,,Yes
+2/26/2026 6:43:50,Pratt and Whitney,East Hartford,P2,Engineering,3,3,1,Yes,3.26,Bachelors,97400,0,4 - Happy,,No - my position is not eligible for a bonus
+2/26/2026 7:56:32,Raytheon,California,M6,Engineering,15,15,2,Yes,4,Bachelors,270000,80000,5 - Estatic,,Yes
+2/26/2026 8:01:20,Raytheon,Tucson,P1,Engineering,3,2,2,Yes,3.35,Bachelors,83000,5100,2 - Unhappy,,Yes
+2/26/2026 8:08:45,Collins Aerospace,remote,p4,Finance,10,4,1,Yes,3,Bachelors,119000,16000,5 - Estatic,"Grandfathered bonus, just never seen it this big",Yes
+2/26/2026 8:10:30,Other (e.g.) corporate,Remote,P6,DT,20,20,4,Yes,3.5,"Bachelors, Masters",207000,65000,4 - Happy,,Yes
+2/26/2026 8:35:32,Raytheon,andover,P1,engineering,0,0,0,Yes,2.6,Bachelors,81000,2200,2 - Unhappy,,Yes
+2/26/2026 9:25:31,Collins Aerospace,North Carolina ,P3,Engineering ,5,3,2,Yes,3,Bachelors,118500,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/26/2026 9:26:12,Pratt and Whitney,CA,P3,Sustainment ,11,1,1,Yes,3.45,Bachelors,121906,13763.77,4 - Happy,,Yes
+2/26/2026 9:28:43,Collins Aerospace,Richardson,P4,Engineering,13,0,0,Yes,2.9,"Bachelors, Masters",4000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/26/2026 9:56:22,Raytheon,Remote,P4,Engineering,15,15,4,Yes,2.55,"Bachelors, Masters",4000,12000,2 - Unhappy,"Satisfied with the bonus, unsatisfied with the merit.",Yes
+2/26/2026 9:57:43,Raytheon,Tucson,P1,Engineering ,0,0,0,No - too recent of a hire,,Bachelors,87000,,,,No - too recent of a hire
+2/26/2026 10:10:30,Raytheon,Remote,P3,Engineering,8,8,2,Yes,3.8,Bachelors,121000,9145,4 - Happy,,Yes
+2/26/2026 10:27:40,Raytheon,Marlborough,P1,Engineering,3,3,3,Yes,3,Bachelors,87604,5171,3 - Ambivalent,,Yes
+2/26/2026 10:29:54,Pratt and Whitney,North Berwick,P2,Engineering,2,2,2,Yes,2.67,Bachelors,92400,9500,3 - Ambivalent,,Yes
+2/26/2026 10:45:29,Raytheon,Tucson,P5,Engineering ,20,16,4,Yes,3.25,Masters,159000,12700,4 - Happy,,Yes
+2/26/2026 10:46:47,Pratt and Whitney,"Middletown, CT",P4,Engineering,11,11,1,Yes,3.05,"Bachelors, Masters",135000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/26/2026 10:53:40,Collins Aerospace,Cedar Rapids,P2,Engineering,2,2,1,Yes,3.1,"Bachelors, Masters",97800,0,4 - Happy,,No - my position is not eligible for a bonus
+2/26/2026 11:11:10,Raytheon,Remote,P5,Supply Chain,14,2,0,Yes,3,Bachelors,173000,12600,4 - Happy,,Yes
+2/26/2026 11:11:47,Collins Aerospace,Cedar Rapids,P2,Engineering,1,1,1,Yes,3.1,"Bachelors, Masters",102069,0,4 - Happy,,No - my position is not eligible for a bonus
+2/26/2026 11:25:12,Raytheon,Remote,P2,Engineering ,8,8,4,Yes,2.65,Bachelors,97253.49,5319.98,2 - Unhappy,,Yes
+2/26/2026 11:38:22,Collins Aerospace,California ,P5,Engineering,15,15,1,Yes,3,"Bachelors, Masters",174832,45000,5 - Estatic,,Yes
+2/26/2026 11:45:33,Other (e.g.) corporate,North Texas,P7,DT,45,23,4,Yes,2.31,"Bachelors, Masters",252500,82000,4 - Happy,,Yes
+2/26/2026 12:08:20,Raytheon,Remote,M5,ES,30,20,5,Yes,2.75,"Bachelors, Masters",179000,15000,2 - Unhappy,,Yes
+2/26/2026 12:39:05,Raytheon,Huntsville,P1,Engineering,2,0,0,Yes,2,Bachelors,87720,0,3 - Ambivalent,I don’t know how I feel.,No - too recent of a hire
+2/26/2026 12:55:33,Collins Aerospace,WLOX,P3,Engineering,6,4,1,Yes,3,Bachelors,107120,0,2 - Unhappy,,No - my position is not eligible for a bonus
+2/26/2026 13:06:34,Collins Aerospace,Marlboro,P2,Engineering,5,2,2,Yes,3.5,"Bachelors, Masters",112000,6500,4 - Happy,,Yes
+2/26/2026 13:08:20,Collins Aerospace,Cedar Rapids,P3,Engineering,8,8,2,Yes,3.4,Bachelors,126148,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/26/2026 13:13:18,Pratt and Whitney,East Hartford,P2,Wngineering,3,3,3,Yes,2.78,Masters,92500,0,2 - Unhappy,,No - my position is not eligible for a bonus
+2/26/2026 13:38:19,Raytheon,San Diego,P5,Engineering,20,,,,3,Phd,175000,17000,3 - Ambivalent,,Yes
+2/26/2026 13:42:01,Pratt and Whitney,East Hartford,P3,Engineering,5,4,2,Yes,3.46,"Bachelors, Masters",115000,0,4 - Happy,,No - my position is not eligible for a bonus
+2/26/2026 13:48:13,Pratt and Whitney,East Hartford ,P4,Engineering ,15,4,4,Yes,5,Masters,140370,,4 - Happy,Had to force their hand with a offer from another company.  ,No - my position is not eligible for a bonus
+2/26/2026 13:49:58,Raytheon,El Segundo,P5,Engineering,27,27,3,Yes,2,Bachelors,195000,15500,3 - Ambivalent,,Yes
+2/26/2026 14:03:12,Pratt and Whitney,"East Hartford, CT (Remote)",P4,GSC,23,9,2,Yes,3,"Bachelors, Masters",134800,0,3 - Ambivalent,time to move on. Keep saying it year after year,No - my position is not eligible for a bonus
+2/26/2026 14:19:29,Pratt and Whitney,East hartford,P4,Engineering,9,9,2,Yes,3.23,Bachelors,137550,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/26/2026 14:30:10,Raytheon,Remote,P3,Engineering,6,1,1,Yes,4,Phd,124800,5100,4 - Happy,,Yes
+2/26/2026 15:00:54,Pratt and Whitney,East Hartford,P6,Commercial,17,12,6,Yes,3,"Bachelors, Masters",211000,60000,4 - Happy,,Yes
+2/26/2026 15:35:16,Pratt and Whitney,East Hartford ,P2,,1,1,1,Yes,2.97,"Bachelors, Masters",93500,0,2 - Unhappy,,No - too recent of a hire
+2/26/2026 16:40:52,Raytheon,Andover,P4,Engineering,5,5,2,Yes,3,Bachelors,160000,13000,4 - Happy,,Yes
+2/26/2026 17:18:17,Pratt and Whitney,East Hartford,P3,IT,8,1,1,No - too recent of a hire,0,Bachelors,115000,,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/26/2026 17:30:43,Raytheon,Tucson,T5,Engineering ,13,7,2,Yes,3.5,None,91000,4000,4 - Happy,,Yes
+2/26/2026 17:31:11,Other (e.g.) corporate,Remote,P3,Enterprice Services,12,12,4,Yes,4.75,Bachelors,125700,7900,4 - Happy,,Yes
+2/26/2026 17:41:38,Collins Aerospace,Remote,M5,Finance,8,8,1,Yes,0.04,Bachelors,156000,12776,4 - Happy,Promo in August,Yes
+2/26/2026 18:11:35,Raytheon,Tewksbury,P4,PMO,13,11,5,Yes,2.98,Masters,158949.63,11613.29,2 - Unhappy,,Yes
+2/26/2026 18:24:53,Raytheon,Woburn,M5,Engineering,13,13,4,Yes,4.45,"Bachelors, Masters",193477,20272,5 - Estatic,,Yes
+2/26/2026 18:35:18,Raytheon,McKinney,P2,Engineering,6,3,3,Yes,2.3,Bachelors,108000,4800,3 - Ambivalent,Hello from McKinney,Yes
+2/26/2026 18:35:24,Raytheon,Tucson,P3,Engineering,7,7,2,Yes,5,Bachelors,102000,6250,3 - Ambivalent,,Yes
+2/26/2026 18:40:11,Raytheon,Tucson,P3,Engineering,9,8,2,Yes,3,"Bachelors, Masters",121000,10660,4 - Happy,"Bonus was great, raise was fine",Yes
+2/26/2026 19:09:09,Raytheon,Remote,M5,OSCQ,19,7,2,Yes,4,"Bachelors, Masters, Multiple Grad Certs",143000,15000,3 - Ambivalent,,Yes
+2/26/2026 19:27:16,Raytheon,McKinney ,P4,Engineering ,7,7,2,Yes,3.25,"Bachelors, Phd",150000,12000,4 - Happy,,Yes
+2/26/2026 19:40:23,Collins Aerospace,Remote,P3,Security,3,3,1,Yes,4,Bachelors,114400,0,4 - Happy,,No - my position is not eligible for a bonus
+2/26/2026 19:45:06,Raytheon,Dulles,P2,Engineering,4,1,1,Yes,2.7,Bachelors,102700,4600,4 - Happy,,Yes
+2/26/2026 19:56:52,Raytheon,CA,P4,Engineering ,15,4,4,Yes,2.6,Masters,161000,11900,3 - Ambivalent,,Yes
+2/26/2026 20:02:21,Raytheon,Tucson,P3,Engineering,11,9,4,Yes,4.25,Masters,120000,7700,4 - Happy,,Yes
+2/26/2026 20:13:52,Raytheon,Tucson,M5,Engineering,19,2,1,Yes,3.3,"Bachelors, Masters",210000,22000,4 - Happy,,Yes
+2/26/2026 20:19:19,Raytheon,Southeast,P5,Engineering,14,4,1,Yes,3.3,"Bachelors, Masters",186000,17000,4 - Happy,,Yes
+2/26/2026 20:33:21,Pratt and Whitney,West palm beach,P3,Process Engineering ,3,3,0,Yes,3,"Bachelors, Masters",108000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/26/2026 21:49:01,Collins Aerospace,Remote,P4,DT,14,8,4,Yes,3,Masters,161452,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/26/2026 21:55:08,Collins Aerospace,Richardson,P3,Engineering,5,4,1,Yes,2.8,"Bachelors, Masters",114500,2876,3 - Ambivalent,,Yes
+2/26/2026 22:12:37,Raytheon,Tucson,P3,Engineering,8,8,4,Yes,3.1,"Bachelors, Masters",123000,7000,3 - Ambivalent,,Yes
+2/26/2026 23:09:31,Collins Aerospace,Remote,P2,Engineering ,4,2,2,Yes,3.5,Bachelors,112000,7000,3 - Ambivalent,,Yes
+2/26/2026 23:09:48,Raytheon,Remote,P3,Engineering,4,4,2,Yes,3,"Bachelors, Masters",126420,7462,2 - Unhappy,,Yes
+2/27/2026 3:37:37,Pratt and Whitney,"East Hartford, CT",P4,Engineering,14,9,1,Yes,2.98,Bachelors,134500,0,2 - Unhappy,"Was told i was exceeding expectations, but didn’t even get 3%",No - my position is not eligible for a bonus
+2/27/2026 4:02:14,Raytheon,Woburn,P4,Engineering,8,3,1,Yes,3.2,"Bachelors, Masters",144000,9800,4 - Happy,,Yes
+2/27/2026 4:51:26,Pratt and Whitney,East Hartford,P4,Engineer,10,10,3,Yes,3.1,Bachelors,129100,0,,,No - my position is not eligible for a bonus
+2/27/2026 5:07:04,Raytheon,Andover ,P3,Engineering,15,3,2,Yes,3.1,None,119393,6600,3 - Ambivalent,,Yes
+2/27/2026 5:22:35,Pratt and Whitney,Remote,P2,Engineering,3,3,2,Yes,3,Bachelors,94400,0,4 - Happy,,No - my position is not eligible for a bonus
+2/27/2026 5:36:12,Collins Aerospace,,P4,Engineering,5,4,2,Yes,3,Bachelors,151000,0,2 - Unhappy,,No - my position is not eligible for a bonus
+2/27/2026 6:14:14,Collins Aerospace,WLOX,P3,Quality,4,4,1,Yes,2.97,"Bachelors, Masters",103940,,2 - Unhappy,,No - my position is not eligible for a bonus
+2/27/2026 6:15:44,Raytheon,Aurora,P4,Engineering,12,3,3,Yes,3.1,"Bachelors, Masters",189382,14099,4 - Happy,,Yes
+2/27/2026 6:42:46,Collins Aerospace,Cedar Rapids,P3,Engineering,5,4,1,Yes,5.07,Bachelors,125000,0,5 - Estatic,,No - my position is not eligible for a bonus
+2/27/2026 6:49:40,Raytheon,Remote,P3,Finance,7,3,3,Yes,3,"Bachelors, Masters",103457,6116,3 - Ambivalent,,Yes
+2/27/2026 6:52:44,Pratt and Whitney,Remote,M5,Supply Chain,10,10,2,Yes,3.3,"Bachelors, Masters",167000,25000,5 - Estatic,,Yes
+2/27/2026 7:05:47,Pratt and Whitney,Ct,P4,Supply Chain - PMO,8,8,2,Yes,4,"Bachelors, Masters",122000,0,4 - Happy,,No - my position is not eligible for a bonus
+2/27/2026 7:26:18,Collins Aerospace,Remote,P4,ENGINEERING,12,2,2,Yes,3.61,Bachelors,159000,0,1 - Terrible,,No - my position is not eligible for a bonus
+2/27/2026 7:29:10,Collins Aerospace,Remote,P3,Engineering,7,6,3,Yes,3.01,Bachelors,121550,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/27/2026 7:32:06,Collins Aerospace,"Melbourne, FL",P5,Engineering,21,13,4,Yes,3,Bachelors,181425,37782,2 - Unhappy,"I'm happy with the bonus, but would have preferred a higher merit increase instead",Yes
+2/27/2026 7:32:38,Raytheon,Richardson,P3,Engineering ,31,31,17,Yes,3,Bachelors,158318,9345,3 - Ambivalent,,Yes
+2/27/2026 8:18:37,Collins Aerospace,Windsor Locks,P4,Engineering,10,5,1,Yes,3.14,Bachelors,128300,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/27/2026 8:33:15,Raytheon,Tucson,P5,PMO,8,8,0,Yes,3,"Bachelors, Masters",169450,12450,4 - Happy,,Yes
+2/27/2026 8:34:29,Raytheon,Tucson,P3,Engineering,5,5,2,Yes,3.2,"Bachelors, Masters",114646.49,7294.72,4 - Happy,,Yes
+2/27/2026 8:36:34,Raytheon,Tucson,P2,Configuration Management,7,3,3,Yes,2.4,Bachelors,80530,4064,3 - Ambivalent,,Yes
+2/27/2026 8:38:11,Raytheon,Tucson,P3,Engineering ,5,5,0,Yes,5,Bachelors,111825,5827.68,4 - Happy,,Yes
+2/27/2026 13:43:53,Raytheon,Tucson,P4,Engineering,22,22,4,Yes,3.1,"Bachelors, Masters",158073,12001,3 - Ambivalent,,Yes
+2/27/2026 8:45:53,Raytheon,Tucson,P3,Finance,6,5,1,Yes,4.75,Masters,4408.55,6320.09,5 - Estatic,,Yes
+2/27/2026 8:47:00,Other (e.g.) corporate,Remote,P4,Facilities ,31,21,9,Yes,3,Bachelors,141000,11000,4 - Happy,,Yes
+2/27/2026 8:55:44,Pratt and Whitney,Longueuil ,P5,Customer Service,13,4,0,Yes,3,Masters,143000,20732,3 - Ambivalent,,Yes
+2/27/2026 9:05:48,Pratt and Whitney,Remote,P5,Engineering,11,11,0,Yes,3,"Bachelors, Masters",164800,1300,4 - Happy,Prorated bonus,Yes
+2/27/2026 9:05:57,Raytheon,Remote,P3,Engineering,6,6,1,Yes,3.1,"Bachelors, Masters",102500,5100,2 - Unhappy,,Yes
+2/27/2026 9:11:13,Raytheon,,P3,Engineering,10,3,3,Yes,2.7,Bachelors,137000,7000,2 - Unhappy,,Yes
+2/27/2026 9:18:22,Pratt and Whitney,East Hartford ,P3,Finance,14,5,4,Yes,2.65,Bachelors,100000,0,1 - Terrible,,No - my position is not eligible for a bonus
+2/27/2026 9:49:48,Pratt and Whitney,East Hartford,P1,Business Systems & Transformation ,0,0,0,No - too recent of a hire,,Bachelors,,0,3 - Ambivalent,Intern to full time converted December. Total time with RTX is 9 months. 2 months as FTE which may mean I am eligible for the wage increase this year. Not too sure. ,No - my position is not eligible for a bonus
+2/27/2026 9:56:00,Collins Aerospace,No Comment,M/P7,Engineering,20,20,5,Yes,3,"Bachelors, Masters",250000,85000,4 - Happy,50k RSUs,Yes
+2/27/2026 9:59:57,Pratt and Whitney,CT,M5,Programs,18,11,3,Yes,5,Bachelors,167274,28841,5 - Estatic,A2 for LDR,Yes
+2/27/2026 10:16:18,Raytheon,Tucson,P4,Engineering,20,8,2,Yes,3,Masters,150000,10000,3 - Ambivalent,,Yes
+2/27/2026 10:21:05,Raytheon,Remote (Expat),P4,Ops,9,2,2,Yes,1.5,"Bachelors, Masters",137329.5,7712,3 - Ambivalent,"Expat Annual Bonus$10,000, Annual AIP Bonus $7,712.10",Yes
+2/27/2026 10:22:27,Collins Aerospace,Remote,P6,DT,11,11,1,Yes,3,"Bachelors, Masters",200000,45000,4 - Happy,,Yes
+2/27/2026 11:31:28,Collins Aerospace,Houston,P5,Engineering,11,7,0,Yes,3,Bachelors,206000,24224,4 - Happy,"Promoted May 2025, bonus prorated",Yes
+2/27/2026 11:31:31,Raytheon,Tucson,P4,Ops,8,4,1,Yes,5,Bachelors,126000,8972,4 - Happy,,Yes
+2/27/2026 11:34:49,Raytheon,Remote,M5,Ops,9,6,1,Yes,3.2,Bachelors,185000,16999,5 - Estatic,,Yes
+2/27/2026 11:38:02,Other (e.g.) corporate,Remote ,P6,,18,6,2,Yes,2.98,Masters,211100,66000,3 - Ambivalent,,Yes
+2/27/2026 11:39:09,Raytheon,Virginia,P5,,13,3,1,Yes,3,"Bachelors, Masters",194000,16000,4 - Happy,,Yes
+2/27/2026 11:39:31,Collins Aerospace,,P5,Ops,14,,4,"No - received a promotion ""inclusive og merit""",,Masters,150000,30000,4 - Happy,,Yes
+2/27/2026 11:40:33,Raytheon,Andover,P1,Engineering,2,2,2,Yes,4.5,Bachelors,86300,5900,3 - Ambivalent,,Yes
+2/27/2026 11:42:28,Raytheon,California,P2,Engineering,3,3,1,Yes,3,Bachelors,107120,6300,3 - Ambivalent,Leaving company for 30+ % salary increase,Yes
+2/27/2026 11:45:51,Raytheon,Virginia ,M5,Engineering ,7,4,0,Yes,3.7,Phd,192000,18000,5 - Estatic,,Yes
+2/27/2026 11:47:53,Pratt and Whitney,Asheville,P3,Quality,9,4,4,Yes,4,Bachelors,107000,12000,4 - Happy,,Yes
+2/27/2026 11:47:58,Collins Aerospace,Windsor locks,P5,Engineer ,20,10,4,Yes,3,Bachelors,206000,43000,3 - Ambivalent,,Yes
+2/27/2026 11:52:56,Pratt and Whitney,East Hartford ,P4,Engineering,8,3,0,Yes,3,"Bachelors, Masters",136000,0,2 - Unhappy,,No - my position is not eligible for a bonus
+2/27/2026 11:59:31,Raytheon,Mississippi (Remote),P5,Engineering,50,23,13,Yes,2.95,None,215609,19101,3 - Ambivalent,The promotion and hiring system is so broken.  There is no opportunity to grow here.  ,Yes
+2/27/2026 12:04:40,Pratt and Whitney,East Hartford,P5,Sustainment,11,6,0,Yes,3.35,Bachelors,137450.5,1649.2,3 - Ambivalent,"They shifted the P5 band to 132,400 after I was promoted to P5 with base 133000 -_-",Pro-rated AIP (December promotion)
+2/27/2026 12:15:29,Collins Aerospace,Rockford,P3,Demand Management,10,9,3,Yes,3,Bachelors,95071,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/27/2026 12:37:49,Pratt and Whitney,East Hartford,P6,Engineering,25,25,3,Yes,3.2,Bachelors,188000,40000,4 - Happy,,Yes
+2/27/2026 12:40:50,Collins Aerospace,Cedar Rapids,P4,Engineering,20,20,2,Yes,3.7,Bachelors,153000,0,3 - Ambivalent,Band penetration % decreased. Everyone who doesn't get a bonus gets screwed.,No - my position is not eligible for a bonus
+2/27/2026 12:49:56,Raytheon,Remote,M6,Digital Technology ,18,18,3,Yes,3.1,Bachelors,,64000,5 - Estatic,,Yes
+2/27/2026 12:53:17,Raytheon,Massachusetts,P2,Engineering,3,3,1,Yes,3,Bachelors,103000,5700,4 - Happy,,Yes
+2/27/2026 13:01:28,Collins Aerospace,Burnsville ,P4,Engineering,35,7,3,Yes,3,Bachelors,153725,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/27/2026 13:04:28,Collins Aerospace,Cedar Rapids,P3,Engineering,7,5,1,Yes,3.42,"Bachelors, Masters",121000,0,4 - Happy,,No - my position is not eligible for a bonus
+2/27/2026 13:18:05,Raytheon,Tucson,P2,Engineering,2,2,2,Yes,3,Masters,102419,5441,3 - Ambivalent,,Yes
+2/27/2026 13:40:42,Raytheon,Tucson,P3,Engineering,10,3,0,"No - received a promotion ""inclusive og merit""",,"Bachelors, Masters",138000,5500,4 - Happy,,Yes
+2/27/2026 13:44:52,Raytheon,Remote,P5,LCC,22,20,1,Yes,2.94,Bachelors,156000,13700,3 - Ambivalent,,Yes
+2/27/2026 13:45:08,Collins Aerospace,Winston Salem,P3,Engineering,10,4,2,Yes,3,Bachelors,120000,0,2 - Unhappy,,No - my position is not eligible for a bonus
+2/27/2026 13:49:55,Collins Aerospace,,P6,Engineering,20,20,2,Yes,3.36,"Bachelors, Masters",197000,57000,4 - Happy,,Yes
+2/27/2026 14:26:36,Other (e.g.) corporate,Rhode Island,P2,Engineering,3,3,1,Yes,4.6,Bachelors,111700,6400,3 - Ambivalent,,Yes
+2/27/2026 14:31:27,Pratt and Whitney,DFW,P4,Strategy,5,5,0,"No - received a promotion ""inclusive og merit""",0,"Bachelors, Masters",115000,11500,3 - Ambivalent,,Yes
+2/27/2026 14:48:56,Raytheon,Aurora,P2,Engineering ,4,3,1,Yes,5.5,Bachelors,97700,7500,4 - Happy,,Yes
+2/27/2026 15:19:27,Raytheon,"Richardson, TX",m5,engineering,16,7,2,Yes,3.4,Bachelors,188000,16600,4 - Happy,,Yes
+2/27/2026 15:22:15,Other (e.g.) corporate,CT - Remote,M6,DT,11,11,4,Yes,4.95,"Bachelors, Masters",227000,70000,5 - Estatic,,Yes
+2/27/2026 15:27:49,Other (e.g.) corporate,,,,,,,,,,,,,,
+2/27/2026 17:16:12,Collins Aerospace,Rockford ,P2,Engineering,4,4,1,Yes,2.5,Bachelors,102000,5900,4 - Happy,,Yes
+2/27/2026 17:23:30,Pratt and Whitney,North Berwick,P3,Engineering,4,4,1,Yes,2.8,"Bachelors, Masters",106300,11500,4 - Happy,,Yes
+2/27/2026 17:24:20,Raytheon,Tucson,P3,Engineering,5,3,0,Yes,3.3,"Bachelors, Masters",109840,7757,4 - Happy,Had a midyear promotion also,Yes
+2/27/2026 17:25:26,Pratt and Whitney,East Hartford,P4,Engineering,10,6,3,Yes,3.21,"Bachelors, Phd",143150,0,4 - Happy,,No - my position is not eligible for a bonus
+2/27/2026 17:28:06,Raytheon,Andover,P2,Engineering,3,3,0,"No - received a promotion ""inclusive og merit""",3,Bachelors,110000,6530,5 - Estatic,I was favored by the stakeholders,Yes
+2/27/2026 17:45:18,Pratt and Whitney,WPB,T5,Dev/Ops,11,0,0,No - too recent of a hire,0,Associates,88000,0,3 - Ambivalent,,No - too recent of a hire
+2/27/2026 17:57:21,Raytheon,Tucson,P3,Engineering ,8,5,3,Yes,6,Bachelors,123000,9100,4 - Happy,,Yes
+2/27/2026 17:57:37,Raytheon,Remote,P3,EHS,8,3,3,Yes,3,"Bachelors, Masters",110068,5343.13,3 - Ambivalent,,Yes
+2/27/2026 18:39:47,Pratt and Whitney,East Hartford,P4,Engineering,4,4,1,Yes,3.57,Phd,138000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/27/2026 18:55:06,Collins Aerospace,Atlanta ,P1,integrated product support analyst,1,0,0,Yes,3.5,Bachelors,62100,0,3 - Ambivalent,Join the company in September 2025 and made the cut for a merit increased.  ,No - my position is not eligible for a bonus
+2/27/2026 18:56:39,Pratt and Whitney,Not CT,don't actually know,QA,27,22,8,Yes,3.7,"Bachelors, Masters",93000,7800,3 - Ambivalent,,Yes
+2/27/2026 19:09:26,Collins Aerospace,Remote,P4,DT,10,2,2,Yes,3.25,Bachelors,145000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/27/2026 19:30:50,Raytheon,McKinney,P4,Ops/Supply Chain,15,8,1,Yes,3.1,Masters,128000,8700,4 - Happy,"Great team, hard to get above 3% merit. ",Yes
+2/27/2026 19:36:49,Raytheon,Tucson,P2,Engineering,3,3,3,Yes,4,"Bachelors, Masters",97400,6100,4 - Happy,,Yes
+2/27/2026 19:55:44,Pratt and Whitney,Oklahoma City,P2,Engineering,2,2,0,Yes,3,Bachelors,91000,10000,4 - Happy,,Yes
+2/27/2026 20:02:53,Collins Aerospace,Cedar Rapids,P1,Engineering,0,0,0,Yes,3.04,Bachelors,95000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/27/2026 20:09:57,Raytheon,Tucson,P3,Engineering,2,2,2,Yes,2.5,"Bachelors, Masters, Phd",140000,8000,4 - Happy,,Yes
+2/27/2026 20:11:52,Pratt and Whitney,East Hartford,M4,Engineering,11,9,3,Yes,3,"Bachelors, Masters",133900,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/27/2026 20:24:23,Raytheon,Tucson,P5,Ops/Supply Chain,25,20,8,Yes,4,Bachelors,205000,18000,4 - Happy,,Yes
+2/27/2026 20:29:04,Raytheon,El Segundo,P2,Engineering,4,4,4,Yes,3.15,"Bachelors, Masters",121018,6990,4 - Happy,,Yes
+2/27/2026 20:40:59,Other (e.g.) corporate,Remote,,Digital Technology,1,0,0,Yes,3.6,Bachelors,87000,0,3 - Ambivalent,,No - my position is not eligible for a bonus
+2/27/2026 20:45:41,Raytheon,Andover,P5,Engineering,24,24,1,Yes,2.85,"Bachelors, Masters",190272,16343.42,3 - Ambivalent,"Feels like the merit increase was shaved to support other department raises despite good performance feedback. This was ""made up for"" with the bonus at 147%",Yes
